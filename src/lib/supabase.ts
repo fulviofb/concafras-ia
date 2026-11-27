@@ -1,10 +1,12 @@
-import { createClient } from '@supabase/supabase-js';
+import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
 const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
 
-if (!supabaseUrl || !supabaseAnonKey) {
-    throw new Error('Supabase URL and Anon Key must be provided in environment variables.');
-}
+// Sem as variáveis, o site continua abrindo: só os Insights caem nos exemplos locais.
+export const supabase: SupabaseClient | null =
+    supabaseUrl && supabaseAnonKey ? createClient(supabaseUrl, supabaseAnonKey) : null;
 
-export const supabase = createClient(supabaseUrl, supabaseAnonKey);
+if (!supabase) {
+    console.warn('Supabase não configurado (VITE_SUPABASE_URL / VITE_SUPABASE_ANON_KEY). Usando conteúdo local.');
+}

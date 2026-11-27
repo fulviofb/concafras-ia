@@ -53,6 +53,11 @@ export default function Insights() {
 
     useEffect(() => {
         async function fetchInsights() {
+            if (!supabase) {
+                setPosts(mockPosts);
+                setIsLoading(false);
+                return;
+            }
             try {
                 // Tenta buscar diretamente do Supabase os últimos 6 posts mais recentes
                 const { data, error } = await supabase

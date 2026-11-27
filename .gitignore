@@ -13,3 +13,5 @@ dist
 # Generated config artifacts
 vite.config.js
 vite.config.d.ts
+.vercel
+.env*.local
