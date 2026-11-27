@@ -9,36 +9,23 @@ const groups: { title: string; items: Item[] }[] = [
         title: 'Comece',
         items: [
             { id: 'hero', label: 'Início' },
-            { id: 'intro', label: 'Introdução' },
-            { id: 'start-here', label: 'Comece por aqui' },
+            { id: 'antes', label: 'Antes de começar' },
+            { id: 'dois-jeitos', label: 'Dois jeitos de trabalhar' },
+        ],
+    },
+    {
+        title: 'Faça',
+        items: [
+            { id: 'o-que-fazer', label: 'O que você quer fazer?' },
             { id: 'workshop', label: 'Do roteiro à tela' },
-        ],
-    },
-    {
-        title: 'Ferramentas',
-        items: [
-            { id: 'image-tools', label: 'Ferramentas de Imagem' },
-            { id: 'video-tools', label: 'Ferramentas de Vídeo' },
-            { id: 'lab-catalog', label: 'Lab Mídia IA' },
-            { id: 'creative-flow', label: 'Fluxo Criativo' },
-            { id: 'ai-assistants', label: 'Assistentes IA' },
-        ],
-    },
-    {
-        title: 'Referências',
-        items: [
-            { id: 'insights', label: 'Insights & Estudos' },
-            { id: 'visual-styles', label: 'Estilos Visuais' },
-            { id: 'visual-glossary', label: 'Glossário Visual' },
-            { id: 'image-prompts', label: 'Prompts de Imagem' },
-            { id: 'video-prompts', label: 'Prompts de Vídeo' },
+            { id: 'exemplos', label: 'Exemplos' },
         ],
     },
     {
         title: 'Mais',
         items: [
-            { id: 'ai-director', label: 'O Diretor' },
-            { id: 'whats-new', label: 'Novidades' },
+            { id: 'ir-alem', label: 'Para ir além' },
+            { id: 'contato', label: 'Ficou com dúvidas?' },
         ],
     },
 ];

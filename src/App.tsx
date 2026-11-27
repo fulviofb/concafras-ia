@@ -1,19 +1,10 @@
 import Hero from './sections/Hero';
-import Intro from './sections/Intro';
-import StartHere from './sections/StartHere';
+import BeforeStart from './sections/BeforeStart';
+import TwoWays from './sections/TwoWays';
+import WhatToMake from './sections/WhatToMake';
 import Workshop from './sections/Workshop';
-import ImageTools from './sections/ImageTools';
-import VideoTools from './sections/VideoTools';
-import LabCatalog from './sections/LabCatalog';
-import CreativeFlow from './sections/CreativeFlow';
-import VisualStyles from './sections/VisualStyles';
-import VisualGlossary from './sections/VisualGlossary';
-import ImagePrompts from './sections/ImagePrompts';
-import VideoPrompts from './sections/VideoPrompts';
-import AIDirector from './sections/AIDirector';
-import AIAssistants from './sections/AIAssistants';
-import Insights from './sections/Insights';
-import WhatsNew from './sections/WhatsNew';
+import Examples from './sections/Examples';
+import GoFurther from './sections/GoFurther';
 import Footer from './sections/Footer';
 import Navigation from './components/Navigation';
 
@@ -23,21 +14,12 @@ function App() {
       <div className="noise-overlay" />
       <Navigation />
       <Hero />
-      <Intro />
-      <StartHere />
+      <BeforeStart />
+      <TwoWays />
+      <WhatToMake />
       <Workshop />
-      <ImageTools />
-      <VideoTools />
-      <LabCatalog />
-      <CreativeFlow />
-      <AIAssistants />
-      <Insights />
-      <VisualStyles />
-      <VisualGlossary />
-      <ImagePrompts />
-      <VideoPrompts />
-      <AIDirector />
-      <WhatsNew />
+      <Examples />
+      <GoFurther />
       <Footer />
     </div>
   );

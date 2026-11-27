@@ -17,6 +17,13 @@ const decisions = [
   ['Título', 'Até quatro palavras, escolhido por último.'],
 ];
 
+// Imagens que a turma votou na oficina (fichas em aquarela).
+const decisionImages: Record<string, string> = {
+  Estilo: '/exemplos/oficina-estilo-1.webp',
+  Protagonista: '/exemplos/oficina-protagonista-1-estilo-1.webp',
+  Lugar: '/exemplos/oficina-lugar-1-estilo-1.webp',
+};
+
 const skeleton = [
   { t: '0–3 s', name: 'Título', what: 'a cartela com o título', shot: '' },
   { t: '3–11 s', name: 'Antes', what: 'a rotina, com tudo o que a história vai usar', shot: 'plano aberto' },
@@ -24,15 +31,6 @@ const skeleton = [
   { t: '19–27 s', name: 'Escolha', what: 'o gesto que revela a mensagem', shot: 'médio, mais perto' },
   { t: '27–35 s', name: 'Depois', what: 'o efeito do gesto, sereno', shot: 'plano aberto' },
   { t: '35–40 s', name: 'Final', what: 'a frase da mensagem e "feito com IA"', shot: '' },
-];
-
-const ladder = [
-  ['Pedir à IA no navegador', 'Celular ou computador e uma conta gratuita. Para todo mundo.'],
-  ['Fichas de personagem e de lugar', 'O mesmo personagem em todas as cenas. Para contar uma história.'],
-  ['Roteiro em pedaços e vídeo com IA', 'Um gerador de vídeo, cena por cena. É aqui que fica caro.'],
-  ['Gerar no próprio computador', 'ComfyUI e uma placa de vídeo. Grátis por geração, exige técnica.'],
-  ['Desenhar com código', 'Uma IA que escreve código. Controle total do estilo.'],
-  ['Um maestro que junta tudo', 'Um agente como o Claude Code orquestra as ferramentas. Para quem produz sempre.'],
 ];
 
 const criteria = [
@@ -148,7 +146,16 @@ export default function Workshop() {
                 <h3 className="font-display text-2xl text-white/90 mb-2">Sete decisões, nesta ordem</h3>
                 <p className="font-body text-gray-500 mb-6">Cada uma é uma etapa real de produção. Na oficina, a turma votou cada uma.</p>
                 <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                  {decisions.map(([t, d], i) => <Card key={t} n={i + 1} title={t} text={d} />)}
+                  {decisions.map(([t, d], i) => (
+                    <div key={t} className="flex flex-col">
+                      {decisionImages[t] && (
+                        <img src={decisionImages[t]} alt={`Imagem votada na oficina: ${t.toLowerCase()}`} loading="lazy" className="w-full aspect-video object-cover rounded-t-xl border border-b-0 border-concafras-blue/20" />
+                      )}
+                      <div className="flex-1 [&>div]:h-full">
+                        <Card n={i + 1} title={t} text={d} />
+                      </div>
+                    </div>
+                  ))}
                 </div>
               </div>
               <div>
@@ -184,11 +191,14 @@ export default function Workshop() {
           )}
 
           {tab === 'escada' && (
-            <div>
-              <p className="font-body text-gray-400 mb-8 max-w-3xl">Seis degraus para fazer vídeo com IA, do mais simples ao mais avançado. Suba só quando o degrau de baixo não der conta.</p>
-              <ol className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                {ladder.map(([t, d], i) => <li key={t}><Card n={`Degrau ${i + 1}`} title={t} text={d} /></li>)}
-              </ol>
+            <div className="max-w-3xl">
+              <p className="font-body text-gray-300 text-lg leading-relaxed mb-6">
+                Na oficina, mostramos uma escada de seis degraus, do celular até o Claude. Hoje ela virou o jeito de
+                usar este site: para cada coisa que você quiser fazer, há o caminho só no navegador e o caminho com o Claude.
+              </p>
+              <a href="#dois-jeitos" className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-concafras-gold/40 text-concafras-gold hover:bg-concafras-gold/10 transition-colors">
+                Ver os dois jeitos de trabalhar <ArrowUpRight className="w-4 h-4" />
+              </a>
             </div>
           )}
 

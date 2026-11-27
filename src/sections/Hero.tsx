@@ -147,11 +147,17 @@ export default function Hero() {
               visible: { opacity: 1, transition: { duration: 1, delay: 1 } }
             }}
           >
-            <p className="font-body text-sm md:text-base tracking-wide text-concafras-accent/60 max-w-md mx-auto">
-              Um guia prático de ferramentas de IA para a divulgação espírita
+            <p className="font-body text-sm md:text-base tracking-wide text-concafras-accent/80 max-w-md mx-auto">
+              Escolha o que você quer fazer. Para cada coisa, mostramos um caminho com o Claude e outro só no navegador.
             </p>
-            <p className="font-body text-xs tracking-[0.2em] text-white/30 uppercase mt-4">
-              por Fúlvio
+            <a
+              href="#o-que-fazer"
+              className="inline-block mt-6 px-7 py-3 rounded-full border border-concafras-gold/50 text-concafras-gold font-body hover:bg-concafras-gold/10 transition-colors"
+            >
+              Começar
+            </a>
+            <p className="font-body text-xs tracking-[0.2em] text-white/40 uppercase mt-6">
+              IA com propósito · Fúlvio Borges
             </p>
           </motion.div>
 
