@@ -11,6 +11,7 @@ const groups: { title: string; items: Item[] }[] = [
             { id: 'hero', label: 'Início' },
             { id: 'intro', label: 'Introdução' },
             { id: 'start-here', label: 'Comece por aqui' },
+            { id: 'workshop', label: 'Do roteiro à tela' },
         ],
     },
     {

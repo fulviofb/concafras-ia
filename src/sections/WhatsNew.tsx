@@ -1,9 +1,17 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, BookOpen, ExternalLink, GitBranch, Map, MessageSquare } from 'lucide-react';
+import { ArrowRight, BookOpen, Clapperboard, ExternalLink, GitBranch, Map, MessageSquare } from 'lucide-react';
 
 const repoBase = 'https://github.com/fulviofb/lab-midia-ia/blob/master';
 
 const news = [
+  {
+    type: 'Oficina',
+    icon: Clapperboard,
+    title: 'Do roteiro à tela',
+    description: 'O método da oficina de curta com IA da Reunião Ismael: sete decisões, o esqueleto de 40 segundos, o crivo e o prompt completo.',
+    date: 'Nov/2026',
+    link: '#workshop',
+  },
   {
     type: 'Trilhas',
     icon: Map,
@@ -65,13 +73,12 @@ export default function WhatsNew() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {news.map((item, index) => (
             <a
               key={item.title}
               href={item.link}
-              target="_blank"
-              rel="noopener noreferrer"
+              {...(item.link.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
               className={`group relative bg-concafras-navy/40 border border-concafras-blue/20 rounded-xl p-8
                 hover:border-concafras-gold/30 hover:bg-concafras-navy/60 transition-all duration-500
                 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}

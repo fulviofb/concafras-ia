@@ -1,6 +1,7 @@
 import Hero from './sections/Hero';
 import Intro from './sections/Intro';
 import StartHere from './sections/StartHere';
+import Workshop from './sections/Workshop';
 import ImageTools from './sections/ImageTools';
 import VideoTools from './sections/VideoTools';
 import LabCatalog from './sections/LabCatalog';
@@ -24,6 +25,7 @@ function App() {
       <Hero />
       <Intro />
       <StartHere />
+      <Workshop />
       <ImageTools />
       <VideoTools />
       <LabCatalog />
