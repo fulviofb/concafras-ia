@@ -156,9 +156,6 @@ export default function Hero() {
             >
               Começar
             </a>
-            <p className="font-body text-xs tracking-[0.2em] text-white/40 uppercase mt-6">
-              IA com propósito · Fúlvio Borges
-            </p>
           </motion.div>
 
           {/* Scroll indicator */}
