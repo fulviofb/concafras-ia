@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { ChevronDown, ExternalLink } from 'lucide-react';
 import { CopyBox, SectionHeader } from '../components/ui';
 import LabCatalog from './LabCatalog';
+import { elevenlabsAfiliado } from '../data/modalidades';
 
 /* "Para ir além": tudo recolhido. Só abre quem quiser. */
 
@@ -14,7 +15,7 @@ const ferramentas: { nome: string; serve: string; preco: string; url: string }[]
   { nome: 'NotebookLM', serve: 'Estudar com os seus livros e textos. Responde citando a fonte e faz resumo em áudio.', preco: 'Grátis', url: 'https://notebooklm.google.com' },
   { nome: 'Canva', serve: 'Montar post, carrossel, convite e vídeo simples com modelos prontos.', preco: 'Grátis · Pro pago', url: 'https://www.canva.com' },
   { nome: 'CapCut', serve: 'Cortar vídeo, juntar cenas e pôr legenda automática.', preco: 'Grátis · recursos pagos', url: 'https://www.capcut.com' },
-  { nome: 'ElevenLabs', serve: 'Narração com voz natural em português.', preco: 'Grátis com limite · pago', url: 'https://elevenlabs.io' },
+  { nome: 'ElevenLabs', serve: 'Narração com voz natural em português. Link de afiliado: se você assinar por ele, o autor do site ganha uma comissão e você não paga nada a mais.', preco: 'Grátis com limite · pago', url: elevenlabsAfiliado },
   { nome: 'Suno', serve: 'Criar música com letra a partir de uma descrição.', preco: 'Grátis com créditos diários', url: 'https://suno.com' },
   { nome: 'HeyGen', serve: 'Um apresentador que fala o seu texto.', preco: 'Grátis com poucos minutos', url: 'https://www.heygen.com' },
   { nome: 'Kling', serve: 'Dar movimento a uma imagem.', preco: 'Créditos grátis por dia · pago', url: 'https://klingai.com' },

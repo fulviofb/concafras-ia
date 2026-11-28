@@ -42,6 +42,7 @@ export type Modalidade = {
 
 export const notebookUrl =
   'https://notebooklm.google.com/notebook/cf3e4adf-5026-47bd-9d98-afdd08de258b';
+export const elevenlabsAfiliado = 'https://try.elevenlabs.io/2e53vjf2o526';
 export const promptOficinaUrl = 'https://oficina-ismael-site.vercel.app/prompt.html?t=turma';
 
 export const modalidades: Modalidade[] = [
@@ -177,6 +178,11 @@ export const modalidades: Modalidade[] = [
       custo: 'Grátis.',
       conferir: 'Revise a legenda automática: ela erra nomes como Emmanuel e Kardec.',
     },
+    exemplo: {
+      titulo: 'Tutorial da lava e seca',
+      legenda: 'Vídeo gravado no celular, cortado, narrado e legendado pelo Claude: o mesmo caminho dos cortes de palestra.',
+      midia: { tipo: 'video', src: '/exemplos/lava-e-seca.mp4', poster: '/exemplos/lava-e-seca.jpg', vertical: true },
+    },
   },
   {
     id: 'explica',
@@ -204,6 +210,11 @@ export const modalidades: Modalidade[] = [
         'Escreva o roteiro de um vídeo de 1 minuto explicando o que é o passe para quem nunca foi a um centro espírita. Divida em 8 telas, com no máximo 12 palavras cada.',
       custo: 'Grátis.',
       conferir: 'Leia em voz alta: se cansar, está longo demais.',
+    },
+    exemplo: {
+      titulo: 'Vídeo de conceitos da oficina',
+      legenda: 'Abertura do vídeo que explicou a oficina: quadros animados, o boneco do Eurípedes e a voz feita com IA, montados pelo Claude.',
+      midia: { tipo: 'video', src: '/exemplos/video-conceitos.mp4', poster: '/exemplos/video-conceitos.jpg' },
     },
   },
   {
@@ -293,6 +304,11 @@ export const modalidades: Modalidade[] = [
         'Escreva a letra de uma canção infantil sobre gratidão, com 2 estrofes curtas e um refrão de 4 versos fácil de repetir.',
       custo: 'Grátis com limite diário.',
       conferir: 'Ouça inteira: às vezes a IA troca palavras da letra.',
+    },
+    exemplo: {
+      titulo: 'Jesus é o Presente (refrão)',
+      legenda: 'Canção de Natal do Projeto Luz e Verso, com a letra na tela. Trecho do animatic do clipe, antes da animação final.',
+      midia: { tipo: 'video', src: '/exemplos/jesus-presente.mp4', poster: '/exemplos/jesus-presente.jpg' },
     },
   },
   {
