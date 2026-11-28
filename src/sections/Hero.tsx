@@ -135,7 +135,8 @@ export default function Hero() {
             <span className="block text-4xl md:text-6xl lg:text-7xl font-light italic text-concafras-accent/80 my-3">
               na Comunicação
             </span>
-            <span className="block text-6xl md:text-8xl lg:text-9xl font-semibold text-gradient-gold leading-none">
+            {/* O degradê só pinta dentro da caixa da linha; o respiro embaixo evita cortar a perna do "p". */}
+            <span className="block text-6xl md:text-8xl lg:text-9xl font-semibold text-gradient-gold leading-none pb-[0.22em] -mb-[0.22em]">
               Espírita
             </span>
           </motion.h1>
